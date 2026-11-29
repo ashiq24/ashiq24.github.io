@@ -21,12 +21,12 @@
 3. Multimodal & Embodied AI: multimodal LLMs and agents, efficient vision-language-action models (VLAs)
 
 **Key Contributions**:
-- Tunable soft equivariance for pretrained vision foundation models with provable bounds on equivariance violation (CVPR 2026)
-- Local scale equivariance for pretrained backbones via a latent deep equilibrium canonicalizer (ICCV 2025)
-- Group downsampling with equivariant anti-aliasing for G-CNNs (ICLR 2025)
+- Tunable soft equivariance (CVPR 2026): weight-space projection for any pretrained model with provable bounds on equivariance error; improves ImageNet accuracy while reducing equivariance error
+- Local scale equivariance (ICCV 2025): a deep equilibrium canonicalizer that improves both accuracy and local scale consistency of four pretrained models (ViT, DeiT, Swin, BEiT) on ImageNet
+- Group downsampling with equivariant anti-aliasing (ICLR 2025): generalizes Shannon-Nyquist anti-aliasing to signals on finite groups, recovering the ideal low-pass filter on cyclic groups; improves accuracy and equivariance while shrinking G-CNNs
 - CoDA-NO: codomain-attention neural operators pretrained across multiphysics PDEs with few-shot transfer (NeurIPS 2024)
-- Truly scale-equivariant deep nets with Fourier layers (NeurIPS 2023)
-- U-NO: memory-efficient U-shaped neural operators (TMLR 2023)
+- Truly scale-equivariant deep nets with Fourier layers (NeurIPS 2023): formulates down-scaling with anti-aliasing on discrete grids, achieving exactly zero scale-equivariance error at competitive accuracy
+- U-NO: memory-efficient U-shaped neural operators with up to 4x lower GPU memory (TMLR 2023)
 - SkipVLA: pairs VLAs with classical motion planning, cutting task-completion time by 46% and energy by 52% on a physical robot arm (2026, under review)
 
 ## Publication Record
@@ -45,7 +45,7 @@
 - **Patent**: US Patent App. 18/758,927 (2025)
 
 ## Industry Experience
-- **Eli Lilly and Company** (Summer 2026): Research Intern, Advanced Intelligence Team. Edge-deployed multi-agent vision system with tool use and automated verification for pharmaceutical manufacturing.
+- **Eli Lilly and Company** (Summer 2026): Research Intern, Advanced Intelligence Team. Edge-deployed multi-agent vision system with tool use for pharmaceutical manufacturing.
 - **Autodesk Research** (Summer 2025): Research Intern. Multimodal LLMs that translate point clouds, images, and text into parametric CAD with guaranteed geometric robustness.
 - **NVIDIA Research** (Summer & Fall 2023): Research Intern. Led CoDA-NO (NeurIPS 2024) and extended it to spherical neural operators for weather-forecasting foundation models.
 

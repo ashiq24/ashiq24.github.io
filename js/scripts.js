@@ -317,7 +317,7 @@ $(document).ready(function () {
 
 
 // Modified from https://codepen.io/SohRonery/pen/wvvBLyP
-var featuredProjectsLimit = 7;
+var featuredProjectsLimit = 10;
 var currentProjectsView = 'featured'; // 'featured' or 'all'
 var currentFilter = '*';
 var filterAtribute = 'data-filter';
