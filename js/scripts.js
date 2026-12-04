@@ -317,8 +317,8 @@ $(document).ready(function () {
 
 
 // Modified from https://codepen.io/SohRonery/pen/wvvBLyP
-var featuredProjectsLimit = 10;
-var currentProjectsView = 'featured'; // 'featured' or 'all'
+// Default view shows papers flagged `selected: true` in _data/research.yaml.
+var currentProjectsView = 'featured'; // 'featured' (selected) or 'all'
 var currentFilter = '*';
 var filterAtribute = 'data-filter';
 var $projects = $('#projects').isotope({
@@ -336,14 +336,21 @@ function updatePublicationDisplay() {
     
     var matchCount = $matching.length;
 
-    // Index matching items so isotope can filter the top featured items
-    $matching.each(function (index) {
-        $(this).attr('data-featured-rank', index < featuredProjectsLimit ? 'featured' : 'more');
+    // Mark selected papers as featured; if a category has none selected, show all of it
+    var isSelected = function (el) {
+        return String($(el).attr('data-selected')).toLowerCase() === 'true';
+    };
+    var selectedCount = $matching.filter(function () { return isSelected(this); }).length;
+    $allProjects.attr('data-featured-rank', 'more');
+    $matching.each(function () {
+        $(this).attr('data-featured-rank', (selectedCount === 0 || isSelected(this)) ? 'featured' : 'more');
     });
+    var featuredCount = (selectedCount === 0) ? matchCount : selectedCount;
+    var totalSelected = $allProjects.filter(function () { return isSelected(this); }).length;
 
     // Update global count labels
     $('.all-count-num').text(totalAll);
-    $('.featured-count-num').text(Math.min(featuredProjectsLimit, totalAll));
+    $('.featured-count-num').text(totalSelected);
     $('#pub-matching-count').text(matchCount);
 
     if (currentProjectsView === 'featured') {
@@ -353,7 +360,7 @@ function updatePublicationDisplay() {
         
         $projects.isotope({ filter: selector });
 
-        var remainingCount = Math.max(0, matchCount - featuredProjectsLimit);
+        var remainingCount = Math.max(0, matchCount - featuredCount);
 
         // Header view toggle buttons state
         $('#btn-view-featured').addClass('active');
@@ -381,10 +388,10 @@ function updatePublicationDisplay() {
         $('#btn-view-featured').removeClass('active');
 
         // Bottom expand button (offers collapsing back if there are more than featuredLimit items)
-        if (matchCount > featuredProjectsLimit) {
+        if (matchCount > featuredCount) {
             $('#pub-expand-container').show();
             $('#btn-load-more-projects').addClass('is-expanded');
-            $('#btn-load-more-projects .expand-text').text('Show Recent Only');
+            $('#btn-load-more-projects .expand-text').text('Show Selected Only');
             $('#btn-load-more-projects .expand-chevron').removeClass('fa-chevron-down').addClass('fa-chevron-up');
         } else {
             $('#pub-expand-container').hide();

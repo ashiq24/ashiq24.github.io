@@ -30,18 +30,22 @@
 - SkipVLA: pairs VLAs with classical motion planning, cutting task-completion time by 46% and energy by 52% on a physical robot arm (2026, under review)
 
 ## Publication Record
-- **WACV 2027**: Neural Implicit Energy Optimization for LiDAR Mapping
+**Selected Publications** (shown by default on the website):
+- **Under review (2026)**: SkipVLA
 - **CVPR 2026**: Tunable Soft Equivariance with Guarantees
 - **IEEE TPAMI 2026**: Neural Operator: Is Data All You Need to Model the World?
-- **ICCV 2025** (2 papers): Local Scale Equivariance; CLIPSym
+- **ICCV 2025**: Local Scale Equivariance with Latent Deep Equilibrium Canonicalizer
 - **ICLR 2025**: Group Downsampling with Equivariant Anti-aliasing
 - **NeurIPS 2024**: CoDA-NO
 - **NeurIPS 2023**: Scale-Equivariant Fourier Layers
+
+**Other Publications**:
+- **WACV 2027**: Neural Implicit Energy Optimization for LiDAR Mapping
+- **ICCV 2025**: CLIPSym
 - **TMLR 2023**: U-NO
 - **TMLR 2022**: GANO
 - **Bioinformatics 2023**: BEENE
 - **PLOS ONE 2022**: CHAPAO
-- **Under review (2026)**: SkipVLA
 - **Patent**: US Patent App. 18/758,927 (2025)
 
 ## Industry Experience

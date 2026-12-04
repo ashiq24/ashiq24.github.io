@@ -12,9 +12,11 @@ I am Md Ashiqur Rahman (pronunciation: /æʃɪk/), a fourth-year PhD student in 
 
 ## Research Highlights
 
-### Recent Publications
-- **ICCV 2025**: CLIPSym - Symmetry Detection with CLIP
-- **ICCV 2025**: Local Scale Equivariance with Deep Equilibrium Canonicalizer
+### Selected Publications
+- **arXiv 2026 (under review)**: SkipVLA - Skipping VLA Steps with Classical Planning for Fast Robot Manipulation
+- **CVPR 2026**: Tunable Soft Equivariance with Guarantees
+- **IEEE TPAMI 2026**: Neural Operator: Is Data All You Need to Model the World?
+- **ICCV 2025**: Local Scale Equivariance with Latent Deep Equilibrium Canonicalizer
 - **ICLR 2025**: Group Downsampling with Equivariant Anti-aliasing
 - **NeurIPS 2024**: Pretraining Codomain Attention Neural Operators (CoDA-NO)
 - **NeurIPS 2023**: Truly Scale-Equivariant Deep Nets with Fourier Layers

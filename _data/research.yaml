@@ -37,6 +37,7 @@ projects:
     system-name:
     gif: assets/img/paper_fig/skipvla_vid.mp4
     conference: arXiv 2026 (under review)
+    selected: true
     conference-web: 
     status:
     website: 
@@ -57,6 +58,7 @@ projects:
     system-name:
     gif: assets/img/paper_fig/softeq_combined.gif
     conference: CVPR 2026
+    selected: true
     conference-web:
     status:
     website: https://ashiq24.github.io/soft-equivariance/
@@ -77,6 +79,7 @@ projects:
     system-name:
     gif: assets/img/paper_fig/tpami_neural_operator.png
     conference: IEEE TPAMI 2026
+    selected: true
     conference-web: https://ieeexplore.ieee.org/document/11478340
     status:
     website: 
@@ -117,6 +120,7 @@ projects:
     system-name:
     gif: assets/img/paper_fig/local_scale_logo.png
     conference: ICCV 2025 
+    selected: true
     conference-web:
     status:
     authors: <u>Md Ashiqur Rahman</u>, Chiao-An Yang, Michael N. Cheng, Lim Jun Hao, Jeremiah Jiang, Teck-Yian Lim, Raymond A. Yeh
@@ -137,6 +141,7 @@ projects:
     system-name:
     gif: assets/img/paper_fig/group_dwn_teaser.jpg
     conference: ICLR 2025 
+    selected: true
     conference-web:
     status:
     authors: <u>Md Ashiqur Rahman</u>, Raymond A. Yeh
@@ -156,6 +161,7 @@ projects:
     system-name: 
     gif: assets/img/paper_fig/codano.png
     conference: NeurIPS 2024 
+    selected: true
     conference-web: 
     status:
     authors: <u>Md Ashiqur Rahman</u>, Robert Joseph George, Mogab Elleithy, Daniel Leibovici, Zongyi Li, Boris Bonev, Colin White, Julius Berner, Raymond A. Yeh, Jean Kossaifi, Kamyar Azizzadenesheli, Anima Anandkumar
@@ -174,6 +180,7 @@ projects:
     system-name:
     gif: assets/img/paper_fig/scale_eq.gif
     conference: NeurIPS 2023 
+    selected: true
     conference-web:
     status:
     authors: <u>Md Ashiqur Rahman</u>, Raymond A. Yeh
