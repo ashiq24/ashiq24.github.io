@@ -129,10 +129,12 @@
                 site.data.about.pronunciation-emoji }} </span> {% endif %}
         </h2>
         <p></p>
-        {{ site.data.about.first-paragraph }}
+        <p>{{ site.data.about.first-paragraph }}</p>
+        {% if site.data.about.industry-paragraph %}
+        <p>{{ site.data.about.industry-paragraph }}</p>
+        {% endif %}
         {% if site.data.about.second-paragraph %}
-        <p></p>
-        {{ site.data.about.second-paragraph }}
+        <p>{{ site.data.about.second-paragraph }}</p>
         {% endif %}
         <p></p>
         <div class="codebox">
