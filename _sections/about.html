@@ -138,11 +138,7 @@
         {% endif %}
         <p></p>
         <div class="codebox">
-            {{ site.data.about.research-introduction }}
-            <p></p>
-            {% for interest in site.data.about.research-interests %}
-            {% include_relative _libs/about_widget.html %}
-            {% endfor %}
+            <p class="mb-0">{{ site.data.about.research-introduction }}</p>
         </div>
         <p></p>
         {{ site.data.about.feedback-text }}
